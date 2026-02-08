@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi primera página web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+        }
+
+        img {
+            width: 250px;
+            margin-top: 30px;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenido a mi primera página web</h1>
+        <p>Haz clic en la imagen 👇</p>
+    </header>
+
+    <!-- Imagen con evento click -->
+    <img 
+        src="gatito.jpg" 
+        alt="Gatito programador"
+        onclick="mostrarMensaje()"
+    >
+
+    <script>
+        function mostrarMensaje() {
+            alert("Gracias por visitar mi primera página web, un like y arreglo el siase y nexus att: Mich");
+        }
+    </script>
+
+</body>
+</html>
